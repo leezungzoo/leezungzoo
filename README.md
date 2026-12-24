@@ -2,7 +2,7 @@
 
 # Hi, I'm leezungzoo 👋
 
-### Software · Web · AI
+### Software / Web / AI
 
 CBNU DEPARTMENT OF COMPUTERSCIENCE | 2025.03 
 
