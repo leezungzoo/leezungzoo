@@ -1,14 +1,14 @@
 <div align="center">
 
-# Hi, I'm leezungzoo 👋
+<img src="./assets/banner.svg" width="100%" alt="leezungzoo — Software, Web, AI" />
 
-### Software / Web / AI
+<br />
 
-CBNU DEPARTMENT OF COMPUTERSCIENCE | 2025.03 
+**CBNU DEPARTMENT OF COMPUTER SCIENCE · 2025.03 ~**
 
 웹 서비스를 만들고, 데이터를 분석하고, 모델을 학습하며 성장합니다.
 
-[GitHub](https://github.com/leezungzoo) · [Repositories](https://github.com/leezungzoo?tab=repositories)
+<a href="#-featured-projects">Projects</a> · <a href="#-languages--technologies">Tech Stack</a> · <a href="#-contribution-snake">Activity</a>
 
 </div>
 
@@ -24,9 +24,9 @@ CBNU DEPARTMENT OF COMPUTERSCIENCE | 2025.03
 
 ## 🛠 Languages & Technologies
 
-### 프로젝트 · 수업 · 스터디에서 만난 언어
+### Languages
 
-<img alt="C" src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge" /> <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge" /> <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge" /> <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-B89B00?style=for-the-badge" /> <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge" /> <img alt="Java" src="https://img.shields.io/badge/Java-D97706?style=for-the-badge" /> <img alt="Rust" src="https://img.shields.io/badge/Rust-000000?style=for-the-badge" /> <img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge" /> <img alt="CSS3" src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge" />
+<img alt="Swift" src="https://img.shields.io/badge/Swift-F05138?style=for-the-badge&amp;logo=swift&amp;logoColor=white" /> <img alt="C" src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge" /> <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge" /> <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge" /> <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-B89B00?style=for-the-badge" /> <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge" /> <img alt="Java" src="https://img.shields.io/badge/Java-D97706?style=for-the-badge" /> <img alt="Rust" src="https://img.shields.io/badge/Rust-000000?style=for-the-badge" /> <img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge" /> <img alt="CSS3" src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge" />
 
 ### Web & Backend
 
@@ -34,11 +34,11 @@ CBNU DEPARTMENT OF COMPUTERSCIENCE | 2025.03
 
 ### AI & Data
 
-<img alt="Machine Learning" src="https://img.shields.io/badge/Machine%20Learning-6366F1?style=for-the-badge" /> <img alt="Deep Learning" src="https://img.shields.io/badge/Deep%20Learning-8B5CF6?style=for-the-badge" /> <img alt="PaddleOCR" src="https://img.shields.io/badge/PaddleOCR-2563EB?style=for-the-badge" /> <img alt="PaddlePaddle" src="https://img.shields.io/badge/PaddlePaddle-2563EB?style=for-the-badge" /> <img alt="OpenCV" src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge" /> <img alt="NumPy" src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge" /> <img alt="pandas" src="https://img.shields.io/badge/pandas-150458?style=for-the-badge" /> <img alt="Matplotlib" src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" />
+<img alt="Apple Vision" src="https://img.shields.io/badge/Apple_Vision-111827?style=for-the-badge&amp;logo=apple&amp;logoColor=white" /> <img alt="Machine Learning" src="https://img.shields.io/badge/Machine%20Learning-6366F1?style=for-the-badge" /> <img alt="Deep Learning" src="https://img.shields.io/badge/Deep%20Learning-8B5CF6?style=for-the-badge" /> <img alt="PaddleOCR" src="https://img.shields.io/badge/PaddleOCR-2563EB?style=for-the-badge" /> <img alt="PaddlePaddle" src="https://img.shields.io/badge/PaddlePaddle-2563EB?style=for-the-badge" /> <img alt="OpenCV" src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge" /> <img alt="NumPy" src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge" /> <img alt="pandas" src="https://img.shields.io/badge/pandas-150458?style=for-the-badge" /> <img alt="Matplotlib" src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" />
 
 ### Database & Environment
 
-<img alt="MySQL" src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge" /> <img alt="Oracle Database" src="https://img.shields.io/badge/Oracle%20Database-F80000?style=for-the-badge" /> <img alt="Oracle Cloud" src="https://img.shields.io/badge/Oracle%20Cloud-F80000?style=for-the-badge" /> <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge" /> <img alt="Linux" src="https://img.shields.io/badge/Linux-333333?style=for-the-badge" />
+<img alt="SQLite" src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&amp;logo=sqlite&amp;logoColor=white" /> <img alt="MySQL" src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge" /> <img alt="Oracle Database" src="https://img.shields.io/badge/Oracle%20Database-F80000?style=for-the-badge" /> <img alt="Oracle Cloud" src="https://img.shields.io/badge/Oracle%20Cloud-F80000?style=for-the-badge" /> <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge" /> <img alt="Linux" src="https://img.shields.io/badge/Linux-333333?style=for-the-badge" />
 
 <sub>공개 저장소의 코드·의존성·프로젝트 설명을 기준으로 정리했습니다. 팀·포크·수업 저장소의 기술도 포함하며, 각 기술의 개인 기여도나 숙련도를 의미하지 않습니다.</sub>
 
@@ -46,6 +46,7 @@ CBNU DEPARTMENT OF COMPUTERSCIENCE | 2025.03
 
 | 프로젝트 | 주요 내용 | 프로젝트 기술 |
 | :--- | :--- | :--- |
+| **단어공방 · Word Exam OCR** | 단어 사진 인식 → 목록 편집 → 무작위 출제 → 시험지·정답지 PDF 생성 | Python, Swift, Apple Vision, SQLite · 비공개 저장소 |
 | [FC26 Player Scouting Agent](https://github.com/leezungzoo/agent_design/tree/main/aigent) | 선수 데이터 분석·랭킹, 스카우팅 리포트, Chat Agent, 스쿼드 추천 | Python, FastAPI, pandas, JavaScript, Oracle |
 | [Bluecap](https://github.com/leezungzoo/bluecap) | 게시판·뉴스·선수 정보·쇼핑 기능을 갖춘 웹 프로젝트 | React, JavaScript, CSS, Node.js, Express, MySQL |
 | [OCR 오픈소스 개발 프로젝트](https://github.com/leezungzoo/CBNU-25-2-OpenSource-Dev-Project) | OCR 엔진 및 웹 클라이언트·서버 구성 | PaddleOCR, OpenCV, React, TypeScript, Vite, Spring Boot |
@@ -57,7 +58,7 @@ CBNU DEPARTMENT OF COMPUTERSCIENCE | 2025.03
 **머신러닝·딥러닝 모델 학습 경험**을 바탕으로 AI와 데이터 기반 서비스를 탐구합니다.
 
 - **모델 학습 경험** — 머신러닝 및 딥러닝 모델 학습 수행
-- **컴퓨터 비전 프로젝트** — PaddleOCR·OpenCV 기반 OCR 프로젝트 경험
+- **컴퓨터 비전 프로젝트** — PaddleOCR·OpenCV 기반 OCR 및 macOS Vision 기반 단어 인식 앱 개발
 - **AI 서비스 개발** — OpenAI 연동 Chat Agent 및 선수 데이터 분석 서비스 구현
 
 ## 📚 Learning Archive
