@@ -4,7 +4,7 @@
 
 <br />
 
-**CBNU DEPARTMENT OF COMPUTER SCIENCE · 2025.03 ~**
+CBNU DEPARTMENT OF COMPUTER SCIENCE · 2025.03 ~
 
 웹 서비스를 만들고, 데이터를 분석하고, 모델을 학습하며 성장합니다.
 
